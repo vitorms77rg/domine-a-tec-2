@@ -52,7 +52,7 @@ Desenvolver uma plataforma que auxilie estudantes a conhecer e utilizar recursos
 
 ## Status do projeto
 
-🚧 Em desenvolvimento
+🚧 Em desenvolvimento — fase de UX/UI
 
 ## Origem
 
