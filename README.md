@@ -76,7 +76,3 @@ Desenvolver uma plataforma que auxilie estudantes a conhecer e utilizar recursos
 🚧 Em desenvolvimento — fase de UX/UI
 
 💻 Em desenvolvimento — código frontend
-
-## Origem
-
-O projeto atual é uma evolução do protótipo original desenvolvido em Kodular e apresentado em feiras científicas. A versão 2.0 busca transformar a proposta original em uma aplicação web mais completa, utilizando conceitos de desenvolvimento de software, programação, banco de dados e arquitetura de sistemas aprendidos durante a formação em ADS.
