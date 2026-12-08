@@ -2,28 +2,49 @@
 
 > Evolução do projeto científico Domine a Tec para uma aplicação web desenvolvida durante a formação em ADS.
 
-## Sobre o projeto
+## Origem do projeto
 
-    O Domine a Tec 2.0 é uma plataforma educacional destinada a auxiliar estudantes na descoberta e utilização consciente e eficiente de recursos tecnológicos como ferramentas de apoio à aprendizagem.
+### Projeto científico — Conectados na Aprendizagem: Dominando a Tec.
 
-    O projeto tem origem no projeto científico "Conectados na Aprendizagem: Dominando a Tec.", desenvolvido em equipe a partir de uma pesquisa de campo realizada com estudantes.
+O projeto científico foi desenvolvido em equipe a partir de uma pesquisa de campo realizada com estudantes, buscando compreender como os recursos tecnológicos eram utilizados no processo de aprendizagem.
 
-    A versão 2.0 representa a evolução do projeto original para uma aplicação web, sendo atualmente desenvolvida individualmente durante a formação em Análise e Desenvolvimento de Sistemas (ADS). A proposta é aplicar, na prática, conhecimentos adquiridos ao longo da formação, utilizando tecnologias como HTML, CSS, JavaScript, Python, Flask, PostgreSQL e Git.
-
-    ## Autores do projeto científico
+### Autores do projeto científico
 
 - Vitor Santos
 - Antonio Douglas
 - Luiza Silva
-    ## Problema
+
+### Problema identificado na pesquisa
 
 A pesquisa identificou que muitos estudantes reconhecem que a tecnologia pode ser utilizada como apoio aos estudos, mas não sabem como utilizá-la de maneira eficiente.
 
 Também foi observado o uso de Inteligência Artificial pelos estudantes sem o conhecimento necessário para utilizá-la adequadamente no processo de aprendizagem.
 
-## Objetivo
+---
+
+## Sobre o Domine a Tec 2.0
+
+O Domine a Tec 2.0 é uma aplicação web educacional inspirada no projeto científico original, destinada a auxiliar estudantes na descoberta e utilização consciente e eficiente de recursos tecnológicos como ferramentas de apoio à aprendizagem.
+
+A versão 2.0 é um projeto independente, desenvolvido individualmente durante a graduação em Análise e Desenvolvimento de Sistemas (ADS), com foco no aprendizado prático de desenvolvimento de software e na construção de um portfólio profissional.
+
+### Desenvolvedor
+
+- Vitor Santos
+
+### Objetivo da aplicação
 
 Desenvolver uma plataforma que auxilie estudantes a conhecer e utilizar recursos tecnológicos de forma mais eficiente no processo de aprendizagem, oferecendo informações, orientações e ferramentas que contribuam para a organização e melhoria dos estudos.
+
+### Objetivos de aprendizado
+
+- Aplicar na prática os conhecimentos adquiridos durante a graduação.
+- Desenvolver uma aplicação web responsiva.
+- Aprender a integrar front-end, back-end e banco de dados.
+- Praticar versionamento de código com Git e GitHub.
+- Desenvolver habilidades de planejamento, organização e documentação de software.
+- Construir um projeto para o portfólio profissional.
+
 
 ## Funcionalidades da V1
 
@@ -54,7 +75,7 @@ Desenvolver uma plataforma que auxilie estudantes a conhecer e utilizar recursos
 
 🚧 Em desenvolvimento — fase de UX/UI
 
-💻 Em desenvolvimento — código
+💻 Em desenvolvimento — código frontend
 
 ## Origem
 
