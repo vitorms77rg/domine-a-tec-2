@@ -60,10 +60,6 @@ header {
     background-color: transparent;
 }
 
-.busca {
-width: 80%;
-margin: 20px auto;
-}
 
 .busca img {
     width: 20px;
@@ -78,6 +74,10 @@ margin: 20px auto;
     gap: 5px;
     background-color: #FFFFFF;
     border-radius: 12px;
+    padding: 0 10px;
+}
+
+.categoria {
     padding: 0 10px;
 }
 
@@ -111,9 +111,7 @@ margin: 20px auto;
    
 }
 
-.categoria {
-    padding: 0 10px;
-}
+
 
 .destaques h2 {
     font-size: 14px;
